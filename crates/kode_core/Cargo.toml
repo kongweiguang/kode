@@ -3,12 +3,13 @@
 name = "kode_core"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "Workspace domain model, command palette registry, and VS Code theme adapter for Kode"
+description = "Workspace domain model, persistent panel identities, and validated settings for Kode"
 
 [dependencies]
-kpui.workspace = true
+kpui = { workspace = true, features = ["kit", "dock", "data"] }
 
 [lints]
 workspace = true

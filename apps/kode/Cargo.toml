@@ -3,18 +3,35 @@
 name = "kode"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 description = "Kode — Ultra-fast native Rust & KPUI editor workbench"
 
+[features]
+default = []
+inspect = ["kpui/inspect"]
+
 [dependencies]
-kpui.workspace = true
+kpui = { workspace = true, features = [
+    "desktop",
+    "gpu",
+    "text-native",
+    "kit",
+    "dock",
+    "data",
+    "canvas",
+    "ext",
+] }
 kode_core.workspace = true
 kode_buffer.workspace = true
 kode_editor.workspace = true
 kode_terminal.workspace = true
 kode_git.workspace = true
 kode_preview.workspace = true
+
+[dev-dependencies]
+kpui_test.workspace = true
 
 [lints]
 workspace = true

@@ -3,12 +3,13 @@
 name = "kode_terminal"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "Native ConPTY split terminal with 12-byte compact TermCell grid and frame-paced dirty-row rendering"
+description = "Native ConPTY split terminal contracts with 16-byte TermCell grid and frame-paced immutable deltas"
 
 [dependencies]
-kpui.workspace = true
+kpui = { workspace = true, features = ["kit"] }
 
 [lints]
 workspace = true

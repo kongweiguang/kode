@@ -3,12 +3,13 @@
 name = "kode_git"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "Synchronized side-by-side word-level Git diff view, hunk staging, and commit topology canvas"
+description = "Synchronized side-by-side Git diff contracts, revision-guarded hunk headers, and commit topology"
 
 [dependencies]
-kpui.workspace = true
+kpui = { workspace = true, features = ["kit", "canvas"] }
 kode_buffer.workspace = true
 
 [lints]

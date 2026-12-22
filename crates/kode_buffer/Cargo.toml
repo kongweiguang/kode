@@ -3,9 +3,10 @@
 name = "kode_buffer"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "Dual-mode PieceTable B-Tree and paged mmap GB-scale text buffer with multi-cursor transactions"
+description = "UI-free dual-mode PieceTable B-Tree and paged mmap 16 GiB text buffer contracts"
 
 [lints]
 workspace = true

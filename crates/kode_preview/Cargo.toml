@@ -3,12 +3,13 @@
 name = "kode_preview"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "Zero-WebView instant native previews for Markdown, million-row CSV/TSV tables, and SVG/images"
+description = "Zero-WebView native preview contracts with bounded limits and RFC-4180 CSV record scanning"
 
 [dependencies]
-kpui.workspace = true
+kpui = { workspace = true, features = ["kit", "data", "canvas"] }
 
 [lints]
 workspace = true

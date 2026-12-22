@@ -17,21 +17,13 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.95"
 authors = ["kongweiguang"]
-license = "MIT OR Apache-2.0"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/kongweiguang/kode"
 homepage = "https://github.com/kongweiguang/kode"
 
 [workspace.dependencies]
-kpui = { path = "../kpui/crates/kpui", version = "0.1.0", default-features = false, features = [
-    "desktop",
-    "gpu",
-    "text-native",
-    "kit",
-    "dock",
-    "data",
-    "canvas",
-    "ext",
-] }
+kpui = { path = "../kpui/crates/kpui", version = "0.1.0", default-features = false }
+kpui_test = { path = "../kpui/crates/kpui_test", version = "0.1.0" }
 
 kode_core = { path = "crates/kode_core", version = "0.1.0" }
 kode_buffer = { path = "crates/kode_buffer", version = "0.1.0" }
@@ -62,12 +54,19 @@ all = "warn"
 [workspace.lints.clippy]
 allow_attributes_without_reason = "deny"
 undocumented_unsafe_blocks = "deny"
+unnecessary_safety_comment = "warn"
+unnecessary_safety_doc = "warn"
 dbg_macro = "deny"
 todo = "deny"
 unimplemented = "deny"
 mem_forget = "deny"
 rc_mutex = "deny"
 unwrap_used = "warn"
+expect_used = "warn"
+fn_params_excessive_bools = "warn"
+too_many_lines = "warn"
+print_stdout = "warn"
+print_stderr = "warn"
 doc_markdown = "warn"
 large_stack_arrays = "warn"
 redundant_clone = "warn"
@@ -83,3 +82,11 @@ panic = "abort"
 strip = "symbols"
 debug = 0
 incremental = false
+
+[profile.dist-size]
+inherits = "release"
+opt-level = "z"
+
+[profile.dist-fast]
+inherits = "release"
+opt-level = 3

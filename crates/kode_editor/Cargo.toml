@@ -3,14 +3,18 @@
 name = "kode_editor"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "240Hz virtualized code editor component driver with non-blocking optimistic syntax span shifting"
+description = "240Hz virtualized code editor contracts with line-relative spans and stateful incremental lexing"
 
 [dependencies]
-kpui.workspace = true
+kpui = { workspace = true, features = ["kit"] }
 kode_core.workspace = true
 kode_buffer.workspace = true
+
+[dev-dependencies]
+kpui_test.workspace = true
 
 [lints]
 workspace = true
