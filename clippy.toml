@@ -1,0 +1,8 @@
+# @author kongweiguang
+msrv = "1.95"
+allow-unwrap-in-tests = true
+max-fn-params-bools = 1
+type-complexity-threshold = 250
+too-many-lines-threshold = 80
+disallowed-macros = ["std::dbg", "std::todo", "std::unimplemented"]
+doc-valid-idents = ["ConPTY", "GiB", "GitHub", "KPUI", "KiB", "MiB", "PieceTable", "TreeSitter", "WebView", "macOS"]

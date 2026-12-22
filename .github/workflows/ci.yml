@@ -1,0 +1,43 @@
+# @author kongweiguang
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+  RUSTDOCFLAGS: -Dwarnings
+
+jobs:
+  check:
+    name: Format, Clippy, Docs & Tests
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: kode
+      - name: Checkout sibling KPUI engine
+        uses: actions/checkout@v4
+        with:
+          repository: kongweiguang/kpui
+          path: kpui
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: kode
+      - name: Check formatting
+        working-directory: kode
+        run: cargo fmt --all -- --check
+      - name: Clippy strict lint gate
+        working-directory: kode
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Run unit tests
+        working-directory: kode
+        run: cargo test --workspace
+      - name: Build documentation
+        working-directory: kode
+        run: cargo doc --workspace --no-deps

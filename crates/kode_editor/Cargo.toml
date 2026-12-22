@@ -1,0 +1,16 @@
+# @author kongweiguang
+[package]
+name = "kode_editor"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "240Hz virtualized code editor component driver with non-blocking optimistic syntax span shifting"
+
+[dependencies]
+kpui.workspace = true
+kode_core.workspace = true
+kode_buffer.workspace = true
+
+[lints]
+workspace = true

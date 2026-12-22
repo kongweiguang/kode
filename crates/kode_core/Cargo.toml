@@ -1,0 +1,14 @@
+# @author kongweiguang
+[package]
+name = "kode_core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Workspace domain model, command palette registry, and VS Code theme adapter for Kode"
+
+[dependencies]
+kpui.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,85 @@
+# @author kongweiguang
+[workspace]
+resolver = "3"
+members = [
+    "crates/kode_core",
+    "crates/kode_buffer",
+    "crates/kode_editor",
+    "crates/kode_terminal",
+    "crates/kode_git",
+    "crates/kode_preview",
+    "apps/kode",
+]
+default-members = ["apps/kode"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+authors = ["kongweiguang"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kongweiguang/kode"
+homepage = "https://github.com/kongweiguang/kode"
+
+[workspace.dependencies]
+kpui = { path = "../kpui/crates/kpui", version = "0.1.0", default-features = false, features = [
+    "desktop",
+    "gpu",
+    "text-native",
+    "kit",
+    "dock",
+    "data",
+    "canvas",
+    "ext",
+] }
+
+kode_core = { path = "crates/kode_core", version = "0.1.0" }
+kode_buffer = { path = "crates/kode_buffer", version = "0.1.0" }
+kode_editor = { path = "crates/kode_editor", version = "0.1.0" }
+kode_terminal = { path = "crates/kode_terminal", version = "0.1.0" }
+kode_git = { path = "crates/kode_git", version = "0.1.0" }
+kode_preview = { path = "crates/kode_preview", version = "0.1.0" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "forbid"
+keyword_idents_2024 = "forbid"
+non_ascii_idents = "forbid"
+non_local_definitions = "forbid"
+elided_lifetimes_in_paths = "warn"
+missing_debug_implementations = "warn"
+trivial_numeric_casts = "warn"
+unreachable_pub = "warn"
+unused_import_braces = "warn"
+unused_lifetimes = "warn"
+unused_macro_rules = "warn"
+unused_must_use = "deny"
+unused_qualifications = "warn"
+
+[workspace.lints.rustdoc]
+all = "warn"
+
+[workspace.lints.clippy]
+allow_attributes_without_reason = "deny"
+undocumented_unsafe_blocks = "deny"
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+mem_forget = "deny"
+rc_mutex = "deny"
+unwrap_used = "warn"
+doc_markdown = "warn"
+large_stack_arrays = "warn"
+redundant_clone = "warn"
+semicolon_if_nothing_returned = "warn"
+type_complexity = "warn"
+use_self = "warn"
+
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+debug = 0
+incremental = false

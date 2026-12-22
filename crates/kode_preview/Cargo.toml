@@ -1,0 +1,14 @@
+# @author kongweiguang
+[package]
+name = "kode_preview"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Zero-WebView instant native previews for Markdown, million-row CSV/TSV tables, and SVG/images"
+
+[dependencies]
+kpui.workspace = true
+
+[lints]
+workspace = true

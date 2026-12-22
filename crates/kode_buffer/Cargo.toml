@@ -1,0 +1,11 @@
+# @author kongweiguang
+[package]
+name = "kode_buffer"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Dual-mode PieceTable B-Tree and paged mmap GB-scale text buffer with multi-cursor transactions"
+
+[lints]
+workspace = true

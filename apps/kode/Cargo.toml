@@ -1,0 +1,20 @@
+# @author kongweiguang
+[package]
+name = "kode"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Kode — Ultra-fast native Rust & KPUI editor workbench"
+
+[dependencies]
+kpui.workspace = true
+kode_core.workspace = true
+kode_buffer.workspace = true
+kode_editor.workspace = true
+kode_terminal.workspace = true
+kode_git.workspace = true
+kode_preview.workspace = true
+
+[lints]
+workspace = true
