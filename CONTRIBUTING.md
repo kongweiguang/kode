@@ -1,15 +1,15 @@
 <!-- @author kongweiguang -->
 # Contributing to Kode
 
-Kode follows the same SOLID / Open-Closed Principle, zero-bloat dependency discipline, and compiler-enforced static gates as [KPUI](https://github.com/kongweiguang/kpui).
+Kode follows the same SOLID / Open-Closed Principle, zero-bloat dependency discipline, and compiler-enforced static gates as [KPUI](https://github.com/kpui-rs/kpui).
 
 ## 1. Local Sibling-Checkout Setup
 
 Kode path-depends on `../kpui/crates/kpui` and `../kpui/crates/kpui_test`. Clone both repositories side by side and check out the compatible `KPUI_COMPAT_REF` declared in [`.github/workflows/ci.yml`](./.github/workflows/ci.yml):
 
 ```powershell
-git clone https://github.com/kongweiguang/kpui.git
-git clone https://github.com/kongweiguang/kode.git
+git clone https://github.com/kpui-rs/kpui.git
+git clone https://github.com/kpui-rs/kode.git
 cd kode
 cargo run -p kode
 ```

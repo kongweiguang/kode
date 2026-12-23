@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [0.1.0] - Unreleased (Architectural Contract Baseline)
 
-> **Milestone Scope Note**: `0.1.0` establishes Kode's seven-package workspace topology, compiler-enforced safety and style guardrails, and unit-tested domain contracts ahead of Milestone M4 (`WP-22..WP-27`), which executes once the sibling [KPUI](https://github.com/kongweiguang/kpui) UI engine completes M0–M3 and M5 framework acceptance.
+> **Milestone Scope Note**: `0.1.0` establishes Kode's seven-package workspace topology, compiler-enforced safety and style guardrails, and unit-tested domain contracts ahead of Milestone M4 (`WP-22..WP-27`), which executes once the sibling [KPUI](https://github.com/kpui-rs/kpui) UI engine completes M0–M3 and M5 framework acceptance.
 
 ### Verified Domain Contracts & Workspace Infrastructure
 - **Workspace & CI Governance**:

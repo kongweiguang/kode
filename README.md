@@ -6,13 +6,13 @@
 **基于 Rust + KPUI 的超轻量高性能原生编辑器工作台平台（面向秒级冷启动、GB 级文件浏览编辑、内置 ConPTY 分屏终端、并排 Git Diff 与零 WebView 即时预览设计）。**
 
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](./LICENSE)
-[![Powered by KPUI](https://img.shields.io/badge/engine-KPUI-6366f1.svg)](https://github.com/kongweiguang/kpui)
+[![Powered by KPUI](https://img.shields.io/badge/engine-KPUI-6366f1.svg)](https://github.com/kpui-rs/kpui)
 
 ---
 
 ## Implementation Status (`v0.1.0` Contract Baseline)
 
-Kode is developed as the flagship external consumer of [KPUI](https://github.com/kongweiguang/kpui). Per the ecosystem roadmap, KPUI core milestones (M0–M3 & M5) land and pass deterministic headless verification first; Kode's full interactive workbench implementation lands in **Milestone M4 (`WP-22..WP-27`)**.
+Kode is developed as the flagship external consumer of [KPUI](https://github.com/kpui-rs/kpui). Per the ecosystem roadmap, KPUI core milestones (M0–M3 & M5) land and pass deterministic headless verification first; Kode's full interactive workbench implementation lands in **Milestone M4 (`WP-22..WP-27`)**.
 
 | Subsystem | Crate | Verified Today (`v0.1.0` Baseline) | Planned M4 Runtime Delivery |
 |---|---|---|---|
@@ -28,12 +28,12 @@ Kode is developed as the flagship external consumer of [KPUI](https://github.com
 
 ## Sibling-Checkout Workspace Topology & Quickstart
 
-During pre-`1.0` co-development, `kode` references `kpui` via a sibling relative path (`../kpui/crates/kpui`) so cross-crate extension contracts can be verified atomically without forcing premature registry publication. CI pins the compatible `kongweiguang/kpui` revision via `KPUI_COMPAT_REF` in [`.github/workflows/ci.yml`](./.github/workflows/ci.yml).
+During pre-`1.0` co-development, `kode` references `kpui` via a sibling relative path (`../kpui/crates/kpui`) so cross-crate extension contracts can be verified atomically without forcing premature registry publication. CI pins the compatible `kpui-rs/kpui` revision via `KPUI_COMPAT_REF` in [`.github/workflows/ci.yml`](./.github/workflows/ci.yml).
 
 ```text
 parent-dir/
-├── kpui/          # git clone https://github.com/kongweiguang/kpui.git
-└── kode/          # git clone https://github.com/kongweiguang/kode.git
+├── kpui/          # git clone https://github.com/kpui-rs/kpui.git
+└── kode/          # git clone https://github.com/kpui-rs/kode.git
 ```
 
 Run the composition-root bootstrap binary and unit test suite from `kode/` (requires **Rust 1.95+**):

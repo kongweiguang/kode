@@ -18,8 +18,8 @@ edition = "2024"
 rust-version = "1.95"
 authors = ["kongweiguang"]
 license = "GPL-3.0-or-later"
-repository = "https://github.com/kongweiguang/kode"
-homepage = "https://github.com/kongweiguang/kode"
+repository = "https://github.com/kpui-rs/kode"
+homepage = "https://github.com/kpui-rs/kode"
 
 [workspace.dependencies]
 kpui = { path = "../kpui/crates/kpui", version = "0.1.0", default-features = false }
