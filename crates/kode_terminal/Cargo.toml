@@ -11,5 +11,15 @@ description = "Native ConPTY split terminal contracts with 16-byte TermCell grid
 [dependencies]
 kpui = { workspace = true, features = ["kit"] }
 
+[target.'cfg(windows)'.dependencies]
+windows-sys = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Console",
+    "Win32_System_Pipes",
+    "Win32_System_Threading",
+] }
+
 [lints]
 workspace = true

@@ -24,6 +24,7 @@ homepage = "https://github.com/kongweiguang/kode"
 [workspace.dependencies]
 kpui = { path = "../kpui/crates/kpui", version = "0.1.0", default-features = false }
 kpui_test = { path = "../kpui/crates/kpui_test", version = "0.1.0" }
+windows-sys = { version = "=0.61.2", default-features = false }
 
 kode_core = { path = "crates/kode_core", version = "0.1.0" }
 kode_buffer = { path = "crates/kode_buffer", version = "0.1.0" }

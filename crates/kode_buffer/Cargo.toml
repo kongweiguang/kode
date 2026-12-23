@@ -8,5 +8,14 @@ authors.workspace = true
 license.workspace = true
 description = "UI-free dual-mode PieceTable B-Tree and paged mmap 16 GiB text buffer contracts"
 
+[target.'cfg(windows)'.dependencies]
+windows-sys = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Memory",
+    "Win32_System_SystemInformation",
+] }
+
 [lints]
 workspace = true
